@@ -1,0 +1,28 @@
+body{
+    background-color: #5F9EA0;
+}
+h2{
+    text-align: center;
+    background-color: #fff;
+}
+img{
+    display: block;
+    max-width: 100%;
+    
+}
+.card{
+    transition: transform .5s, box-shadow .5s;
+}
+
+.object-fit{
+    object-fit: cover;
+}
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .26);
+}
+.images{
+    width: 100px;
+    height: 100px;
+    margin-right: 5px;
+}       
